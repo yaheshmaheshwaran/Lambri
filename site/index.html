@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Lambri: your AI study companion for Mac</title>
+  <meta name="description" content="Lambri is a free AI study companion for your Mac. Chat from any app, get guided step by step, let the AI Agent do web tasks, watch code run, and talk with Lambri.">
+  <meta property="og:title" content="Meet Lambri">
+  <meta property="og:description" content="Your AI study companion, right on your Mac. Free beta.">
+  <meta property="og:image" content="https://yaheshmaheshwaran.github.io/Lambri/assets/img/og.png">
+  <meta property="og:url" content="https://yaheshmaheshwaran.github.io/Lambri/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0A0E16" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F6FB" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="assets/img/icon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <script>
+    (function () {
+      var p; try { p = localStorage.getItem('lambri-theme'); } catch (e) {}
+      p = p || 'auto';
+      var d = p === 'dark' || (p === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = d ? 'dark' : 'light';
+      document.documentElement.dataset.pref = p;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div class="lights" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span></div>
+
+  <header class="top wrap">
+    <div class="bar glass">
+      <a class="brand" href="./"><img src="assets/img/icon-64.png" alt=""><span>Lambri</span></a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="help/">Help</a>
+      </nav>
+      <div class="bar-end">
+        <div class="theme" role="group" aria-label="Appearance">
+          <button type="button" data-set-theme="auto" aria-pressed="true" title="Match my Mac" aria-label="Match my Mac">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+          </button>
+          <button type="button" data-set-theme="light" aria-pressed="false" title="Light" aria-label="Light">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          </button>
+          <button type="button" data-set-theme="dark" aria-pressed="false" title="Dark" aria-label="Dark">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+          </button>
+        </div>
+        <a class="btn small" href="https://github.com/yaheshmaheshwaran/Lambri/releases/download/v0.1.0-beta.1/Lambri-0.1.0.dmg"><span>Download<span class="long"> for Mac</span></span></a>
+        <details class="menu">
+          <summary aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+          <div class="menu-panel glass">
+            <a href="#features">Features</a>
+            <a href="#how">How it works</a>
+            <a href="#faq">FAQ</a>
+            <a href="help/">Help</a>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <span class="eyebrow glass"><b>Beta 1</b>Free for Mac</span>
+        <h1>Meet Lambri.</h1>
+        <p class="lead">Your AI study companion, right on your Mac.<br><b>Chat, Guide, AI Agent, Visualize and Voice</b> in one free app.</p>
+        <div class="get glass">
+          <img class="get-icon" src="assets/img/icon-180.png" alt="" width="60" height="60">
+          <div class="get-text">
+            <b>Lambri for Mac</b>
+            <span>Version 0.1 Beta 1 · macOS 13 or later</span>
+            <span>Apple silicon and Intel · Free</span>
+          </div>
+          <a class="btn big dl" href="https://github.com/yaheshmaheshwaran/Lambri/releases/download/v0.1.0-beta.1/Lambri-0.1.0.dmg">
+            <span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="arr" d="M12 4v12M6 11l6 6 6-6"/><path d="M5 20h14"/></svg></span>
+            <span class="lbl">Download</span>
+          </a>
+        </div>
+        <a class="more" href="#features">See what it does ↓</a>
+      </div>
+      <div class="stage">
+        <div class="halo" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="floor" aria-hidden="true"></div>
+        <button class="buddy" type="button" aria-label="Say hi to the Lambri robot">
+          <img class="robot" data-art="assets/img/robot" src="assets/img/robot-dark.webp" alt="">
+        </button>
+        <img class="drone" data-art="assets/img/drone" src="assets/img/drone-dark.webp" alt="" aria-hidden="true">
+        <img class="bee" data-art="assets/img/bee" src="assets/img/bee-dark.webp" alt="" aria-hidden="true">
+        <p class="say glass" role="status" aria-live="polite"></p>
+        <span class="hint" aria-hidden="true">Click the robot to say hi</span>
+      </div>
+    </div>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="head reveal">
+          <div class="kicker">Features</div>
+          <h2>Five ways to learn, one companion.</h2>
+          <p>Lambri floats above every app. Ask, get guided, hand off a task, watch code run, or just talk.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card glass w3 reveal">
+            <div>
+              <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Chat</h3>
+              <p>Ask from any app with <kbd>⌥⇧Space</kbd>, or select text and press <kbd>⌥⇧E</kbd> for an explanation. Learning mode gives hints instead of answers.</p>
+            </div>
+            <div class="scene" aria-hidden="true">
+              <div class="win-bar"><i class="dot r"></i><i class="dot y"></i><i class="dot g"></i><span class="t">Explain recursion</span></div>
+              <div class="bubble">Explain recursion with an example</div>
+              <div class="answer">
+                <div><b>Answer:</b> a function that calls itself on a smaller problem, until a base case stops it.
+                  <div class="code"><span class="k">def</span> factorial(n):
+    <span class="k">if</span> n &lt;= 1: <span class="k">return</span> 1
+    <span class="k">return</span> n * factorial(n - 1)</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card glass w3 reveal">
+            <div>
+              <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--ice)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3l7 17 2.5-7L21 10.5z"/></svg>Guide</h3>
+              <p>Stuck on a setting? A small bee flies to the exact place on your Mac and shows you where to click, one step at a time.</p>
+            </div>
+            <div class="scene" aria-hidden="true">
+              <div class="side">
+                <div>Wi‑Fi</div>
+                <div>Bluetooth</div>
+                <div class="on">Network</div>
+                <div>Notifications</div>
+                <div>Displays</div>
+              </div>
+              <img class="mini-bee" data-art="assets/img/bee" src="assets/img/bee-dark.webp" alt="">
+              <div class="step glass"><div class="n">Step 2 of 3</div>Click <b>Network</b> to see your connection.</div>
+            </div>
+          </article>
+
+          <article class="card glass w2 reveal">
+            <div>
+              <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.4-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17.5" cy="20" r="1.2"/></svg>AI Agent</h3>
+              <p>Hands-off web tasks in its own Safari window. It asks before anything that pays, books or sends.</p>
+            </div>
+            <div class="scene" aria-hidden="true">
+              <div class="win-bar"><i class="dot r"></i><i class="dot y"></i><i class="dot g"></i><span class="t">My top 3 picks</span></div>
+              <div class="picks">
+                <div class="pick best"><i></i><span>Best pick</span><span class="k">⌘1</span></div>
+                <div class="pick"><i></i>Lowest price<span class="k">⌘2</span></div>
+                <div class="pick"><i></i>Top rated<span class="k">⌘3</span></div>
+              </div>
+              <div class="confirm"><span>Paying needs your OK</span><span class="pill">⌘↵<span class="tc"> to confirm</span></span></div>
+            </div>
+          </article>
+
+          <article class="card glass w2 reveal">
+            <div>
+              <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V12M10 20V8M15 20V14M20 20V4"/></svg>Visualize</h3>
+              <p>Watch 24 algorithms run step by step, and write and test code in Code Lab.</p>
+            </div>
+            <div class="scene" aria-hidden="true">
+              <div class="win-bar"><span class="t" style="margin-left:0">Binary search · find 26</span></div>
+              <div class="bars">
+                <span style="height:22%"></span><span style="height:34%"></span><span style="height:44%"></span><span style="height:52%"></span>
+                <span class="mid" style="height:60%"></span>
+                <span class="dim" style="height:68%"></span><span class="dim" style="height:78%"></span><span class="dim" style="height:88%"></span><span class="dim" style="height:98%"></span>
+              </div>
+              <div class="marks"><span>lo</span><span>mid</span><span>hi</span></div>
+              <div class="track"></div>
+            </div>
+          </article>
+
+          <article class="card glass w2 reveal">
+            <div>
+              <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Voice</h3>
+              <p>Press <kbd>⌥⇧T</kbd> and talk. Lambri listens, thinks and answers out loud.</p>
+            </div>
+            <div class="scene" aria-hidden="true">
+              <img class="orb" data-art="assets/img/orb" data-still src="assets/img/orb-dark.png" alt="">
+              <div class="talk">
+                <span class="q">“What is a prime number?”</span>
+                <span>A number with exactly two factors: 1 and itself.</span>
+                <div class="wave"><span style="height:10px;animation-delay:-.1s"></span><span style="height:20px;animation-delay:-.5s"></span><span style="height:14px;animation-delay:-.3s"></span><span style="height:24px;animation-delay:-.8s"></span><span style="height:12px;animation-delay:-.2s"></span><span style="height:22px;animation-delay:-.6s"></span><span style="height:16px;animation-delay:-.9s"></span><span style="height:26px;animation-delay:-.4s"></span><span style="height:12px;animation-delay:-.7s"></span><span style="height:18px;animation-delay:-.15s"></span><span style="height:22px;animation-delay:-.55s"></span><span style="height:10px;animation-delay:-.35s"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <div class="small-row">
+            <article class="card glass mini reveal">
+              <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--link)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h6M7 14h10"/></svg></div>
+              <div><h3>Autofill</h3><p>Fill in any form with your saved details using <kbd>⌥⇧F</kbd>. They stay in your Mac's Keychain.</p></div>
+            </article>
+            <article class="card glass mini reveal">
+              <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+              <div><h3>Private by design</h3><p>Nothing is captured in the background, and your chats stay on your Mac. Local AI works offline.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="head reveal">
+          <div class="kicker">How it works</div>
+          <h2>Up and running in a minute.</h2>
+        </div>
+        <div class="steps">
+          <article class="card glass reveal">
+            <div class="num">1</div>
+            <h3>Download</h3>
+            <p>Download <b>Lambri-0.1.0.dmg</b>, open it and drag Lambri into Applications.</p>
+          </article>
+          <article class="card glass reveal">
+            <div class="num">2</div>
+            <h3>Open Anyway, once</h3>
+            <p>Lambri isn't notarized yet. Click <b>Done</b>, then open System Settings › Privacy &amp; Security and click <b>Open Anyway</b>.</p>
+          </article>
+          <article class="card glass reveal">
+            <div class="num">3</div>
+            <h3>Say hello</h3>
+            <p>Lambri welcomes you. Then press <kbd>⌥⇧Space</kbd> in any app, or click the little robot.</p>
+          </article>
+        </div>
+
+        <div class="ai glass reveal">
+          <div class="ai-top">
+            <h3>Choose your AI</h3>
+            <p>Under 18? Everything works with Local AI.</p>
+          </div>
+          <div class="ai-grid">
+            <div><b>Local AI</b><span>Runs entirely on your Mac. Free, private and works offline.</span><em>Any age</em></div>
+            <div><b>Lambri AI</b><span>Free online AI with a daily limit. Sign in with Google.</span><em>18 and older</em></div>
+            <div><b>Custom</b><span>Any OpenAI-compatible server, such as LM Studio, Groq or OpenRouter.</span><em>Online: 18 and older</em></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="head reveal">
+          <div class="kicker">FAQ</div>
+          <h2>Questions, answered.</h2>
+        </div>
+        <div class="faq glass reveal">
+          <details>
+            <summary>Is Lambri free?</summary>
+            <p>Yes. Lambri is free to download and use. Lambri AI has a free daily limit shared by everyone, and it resets at 05:30 India time. Local AI runs on your Mac with no daily limit.</p>
+          </details>
+          <details>
+            <summary>Is my data private?</summary>
+            <p>Nothing is captured in the background, and your chats stay on your Mac. When you send a question to an online AI, it goes to that service to get an answer; Lambri doesn't keep it. Read the <a href="privacy/">Privacy Policy</a>.</p>
+          </details>
+          <details>
+            <summary>I'm under 18. Can I use Lambri?</summary>
+            <p>Yes. Every feature works with Local AI, which runs on your Mac. Online AI (Lambri AI and online Custom servers) is for ages 18 and older.</p>
+          </details>
+          <details>
+            <summary>Why do I have to click "Open Anyway"?</summary>
+            <p>Lambri isn't notarized by Apple yet, because notarization costs money and Lambri is free. Open System Settings › Privacy &amp; Security and click Open Anyway. You do this once per Mac.</p>
+          </details>
+          <details>
+            <summary>Which Macs does it run on?</summary>
+            <p>macOS 13 Ventura or later, on Apple silicon and Intel Macs. Beta 1 was tested on Apple silicon.</p>
+          </details>
+          <details>
+            <summary>Why does Lambri ask for permissions?</summary>
+            <p>Only when you first use a feature that needs one: Accessibility to read the text you select and fill forms, Screen Recording for screenshots, Automation for the AI Agent's Safari window, and the Microphone for Voice. See <a href="help/">Help</a> for details.</p>
+          </details>
+          <details>
+            <summary>How do I update?</summary>
+            <p>New versions are published here. Download the new DMG and drag Lambri into Applications to replace the old one. After an update, macOS may ask for permissions again.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="band glass reveal" id="download">
+          <div class="band-art" aria-hidden="true">
+            <div class="band-halo"></div>
+            <img class="band-icon" src="assets/img/icon-512.png" alt="" width="200" height="200">
+            <div class="band-floor"></div>
+            <img class="band-bee" data-art="assets/img/bee" src="assets/img/bee-dark.webp" alt="">
+          </div>
+          <div class="band-text">
+            <div class="kicker">Download</div>
+            <h2>Study smarter on your Mac.</h2>
+            <p>Free, private and built for students. Try Beta 1 today.</p>
+            <div class="band-cta">
+              <a class="btn big dl" href="https://github.com/yaheshmaheshwaran/Lambri/releases/download/v0.1.0-beta.1/Lambri-0.1.0.dmg">
+                <span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="arr" d="M12 4v12M6 11l6 6 6-6"/><path d="M5 20h14"/></svg></span>
+                <span class="lbl">Download for Mac</span>
+              </a>
+              <a class="btn big ghost" href="https://github.com/yaheshmaheshwaran/Lambri/releases/tag/v0.1.0-beta.1">Release notes</a>
+            </div>
+            <ul class="facts">
+              <li><span>Version</span>0.1 Beta 1</li>
+              <li><span>Needs</span>macOS 13 or later</li>
+              <li><span>Runs on</span>Apple silicon and Intel</li>
+              <li><span>Price</span>Free</li>
+            </ul>
+            <p class="fine">Open the DMG and drag Lambri into Applications. The first time, click <b>Open Anyway</b> in System Settings › Privacy &amp; Security.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="founders">FOUNDED AND CREATED BY</div>
+    <div class="names"><a href="https://github.com/yaheshmaheshwaran">Yahesh M</a> and Ritanya B</div>
+    <nav class="links" aria-label="More">
+      <a href="help/">Help</a>
+      <a href="privacy/">Privacy</a>
+      <a href="licence/">Licence</a>
+      <a href="https://github.com/yaheshmaheshwaran/Lambri/releases">All releases</a>
+      <a href="https://github.com/yaheshmaheshwaran/Lambri/issues/new/choose">Report a problem</a>
+      <a href="https://github.com/yaheshmaheshwaran/Lambri/security/advisories/new">Security</a>
+    </nav>
+    <div class="copy">© 2026 Yahesh M. All rights reserved. Lambri is free to use under its licence.</div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

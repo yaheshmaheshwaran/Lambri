@@ -1,7 +1,10 @@
 # Lambri's free website (GitHub Pages), built by the public repository's .github/workflows/pages.yml. The privacy policy and the licence
 # are copied in from docs/PRIVACY.md and LICENSE when the site is built, so there is only one copy of each.
+# The home page is plain HTML (index.html, copied as it is); the Markdown pages use _layouts/default.html. No theme.
 title: Lambri
 description: An AI study companion for your Mac. Free beta.
-theme: jekyll-theme-primer
 exclude: [README.md]
 plugins: [jekyll-seo-tag]
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
