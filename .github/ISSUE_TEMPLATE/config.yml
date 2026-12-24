@@ -1,0 +1,9 @@
+# Only the forms below; security problems and account deletion have their own, private ways.
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem (private)
+    url: https://github.com/yaheshmaheshwaran/Lambri/security/advisories/new
+    about: Report it privately. Only the owner sees it. Never in a public issue.
+  - name: Delete my Lambri AI account
+    url: https://yaheshmaheshwaran.github.io/Lambri/help/
+    about: In Lambri, Settings → AI Provider → Delete… removes your account and data. No GitHub account needed.

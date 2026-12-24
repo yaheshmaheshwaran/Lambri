@@ -1,0 +1,24 @@
+{% comment %}
+  Lambri's own page frame, in place of the theme's: the same style sheet, a footer that matches Lambri's licence
+  (the theme's calls the site open source), and no scripts from other sites. Not published.
+{% endcomment %}<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+{% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+{{ content }}
+      <div class="footer border-top border-gray-light mt-5 pt-3 text-gray">
+        © 2026 Yahesh M. All rights reserved. Lambri is free to use under its
+        <a href="{{ '/licence/' | relative_url }}">licence</a> ·
+        <a href="{{ '/privacy/' | relative_url }}">Privacy</a> ·
+        <a href="{{ '/help/' | relative_url }}">Help</a>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+Lambri — Proprietary Software Licence
+
+Copyright © 2026 Yahesh M. All rights reserved.
+
+1. Ownership
+   Lambri, including its source code, object code, design, graphics, robot characters, name, logos and
+   documentation (the "Software"), was created by and is owned solely by Yahesh M (the "Owner"). It is
+   protected by copyright and other intellectual-property laws. No ownership rights pass to you.
+
+2. Permission to use the app
+   If you obtained the app from the Owner, or from a download site the Owner runs or authorises, you may
+   install it and use it on Macs you own or control, for your own study. This permission is personal,
+   non-exclusive, non-transferable and can be withdrawn.
+
+3. What you may not do
+   Unless the Owner has given you written permission, you may not:
+   a. copy, modify, adapt, translate or make derivative works of the Software or any part of it, however
+      small;
+   b. distribute, publish, sell, rent, lend, sublicense or otherwise make the Software or any part of it
+      available to anyone;
+   c. reverse engineer, decompile or disassemble the Software, except where applicable law allows it
+      despite this restriction;
+   d. remove or change any copyright, trademark or other notice;
+   e. use the name "Lambri", its robot characters or its logos for any other product or service.
+
+4. Source code
+   Seeing or having access to the source code, for example in a repository, gives no right to use, copy,
+   modify or share it except as the Owner permits in writing.
+
+5. Third-party components
+   The Software includes open-source components that remain under their own licences; see
+   THIRD_PARTY_NOTICES.md and, in the app, Settings → About → Open-source licences. Nothing in this licence
+   limits the rights those licences give you for those components. Software downloaded at your request
+   (the Ollama engine and AI models) is provided by its own owners under their own terms.
+
+6. AI answers and the AI Agent
+   Answers produced by AI models can be wrong, incomplete or unsuitable: check what matters yourself. The AI
+   Agent acts in your web browser only on your instructions, and asks before commitments such as payments or
+   bookings. You are responsible for the actions you approve and for following each website's terms.
+
+7. No warranty
+   The Software is provided "as is", without warranty of any kind, express or implied, including
+   merchantability, fitness for a particular purpose and non-infringement.
+
+8. Limitation of liability
+   To the fullest extent the law allows, the Owner is not liable for any indirect, incidental, special,
+   consequential or exemplary damages, or for any loss of data, profit or opportunity, arising from or
+   related to the Software or this licence.
+
+9. End of this licence
+   This licence ends automatically if you break any of its terms. You must then stop using the Software and
+   delete every copy.
+
+10. Governing law
+   This licence is governed by the laws of India.

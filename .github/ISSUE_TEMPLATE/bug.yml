@@ -1,0 +1,42 @@
+name: Bug report
+description: Something in Lambri doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying the beta. **Everyone can read this page**: never paste passwords, API keys, codes, phone
+        numbers, addresses or other personal details, and crop them out of screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what Lambri did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open the panel with ⌥⇧Space
+        2. …
+  - type: input
+    id: version
+    attributes:
+      label: Lambri version
+      description: Settings → About.
+      placeholder: 0.1.0 (1) · Beta
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      description: Apple menu → About This Mac.
+      placeholder: MacBook Air M2, macOS 26.2
+  - type: dropdown
+    id: ai
+    attributes:
+      label: AI used
+      options: [Local AI, Lambri AI, Custom server, Not about the AI]

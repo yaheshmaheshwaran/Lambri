@@ -1,0 +1,24 @@
+name: Privacy or data request
+description: A question or a request about your data (to see, correct or delete it).
+labels: [privacy]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this page.** Don't write your email address, phone number or any other personal
+        detail here: say what you need, and the owner replies here and asks for anything else privately.
+
+        To delete your Lambri AI account and everything the server kept, you don't need this form: in Lambri,
+        **Settings → AI Provider → Delete…**.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What you need
+      options: [A question about what Lambri keeps or sends, To see my data, To correct my data, To delete my data, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: No personal details, please.
