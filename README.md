@@ -1,8 +1,8 @@
 # Lambri
 
-**A free AI study companion for your Mac.** A small robot floats above every app. Select text and press
-<kbd>⌥⇧E</kbd> to have it explained, ask a question with <kbd>⌥⇧Space</kbd>, practise with quizzes and hints, and
-let the AI Agent and AI Guide help with tasks on websites and on your Mac.
+**A free AI agent for your Mac.** A small robot floats above every app. Let the AI Agent do tasks on websites and the
+AI Guide show you where to click, ask a question with <kbd>⌥⇧Space</kbd>, select text and press <kbd>⌥⇧E</kbd> to have
+it explained, and practise with quizzes and hints.
 
 > **Beta 1.** Lambri's first public version: expect rough edges, and please
 > [report what goes wrong](../../issues/new/choose).
